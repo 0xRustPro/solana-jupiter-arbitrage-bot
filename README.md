@@ -17,8 +17,7 @@ This bot is an open-source CLI tool that allows you to automate your crypto trad
 - **Profit management**
   - [x] min profit % _(target)_
 - **Charts**
-  - [x] latency chart
-  - [x] simulated profit chart
+  - [x] latency chart  
 - **History & Statistics**
   - [x] history of trades (CLI table)
   - [x] statistics of all trades
