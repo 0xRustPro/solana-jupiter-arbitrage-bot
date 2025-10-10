@@ -267,19 +267,6 @@ This setting can be found in the ./src/bot/index.js file as shown below:
 	});
 
 
-
-## contributing
-
-A big thank you to all ARB Protocol developers and everyone who has contributed to the current version!
-<a href="">
-  <img alt="contributors" src="https://opencollective.com/affine/contributors.svg?width=890&button=false" />
-</a>
-
-If you have any ideas or suggestions for improvement while using it, please feel free to contact me.
-
-`Discord: mike1219`
-
-
 ## risk disclaimer
 
 > [!IMPORTANT]
