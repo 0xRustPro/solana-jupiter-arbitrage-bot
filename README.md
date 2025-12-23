@@ -1,4 +1,4 @@
-# Solana Arbitrage Bot
+# Solana Arbitrage Bot #
 
 This bot is an open-source CLI tool that allows you to automate your crypto trading strategies on the Solana blockchain. The bot is currently written in JS and uses the Jupiter V4 SDK to find routes and execute trades.This project is built on the ARB Protocol, with fixes and optimizations applied. Their old repository is outdated and no longer functions properly.
 
@@ -17,8 +17,7 @@ This bot is an open-source CLI tool that allows you to automate your crypto trad
 - **Profit management**
   - [x] min profit % _(target)_
 - **Charts**
-  - [x] latency chart
-  - [x] simulated profit chart
+  - [x] latency chart  
 - **History & Statistics**
   - [x] history of trades (CLI table)
   - [x] statistics of all trades
